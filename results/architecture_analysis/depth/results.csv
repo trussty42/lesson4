@@ -1,0 +1,5 @@
+Model,Train Accuracy,Test Accuracy,Train Time (s),Inference Time (s),Parameters
+Shallow (2 conv),0.9918,0.991,38.97,0.00464,421642
+Medium (4 conv),0.9892,0.9892,27.37,0.00471,197482
+Deep (6 conv),0.9924,0.9936,28.49,0.00472,353386
+CNN + Residual,0.9925,0.9929,34.58,0.00473,160906

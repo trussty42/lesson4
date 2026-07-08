@@ -1,0 +1,4 @@
+Model,Train Accuracy,Test Accuracy,Train Time (s),Inference Time (s),Parameters
+FC Network,0.9852,0.9766,38.83,0.00458,567434
+Simple CNN,0.9922,0.9925,27.39,0.00456,421642
+CNN + Residual,0.9936,0.9854,34.7,0.00471,160906

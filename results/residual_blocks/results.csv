@@ -1,0 +1,4 @@
+Model,Train Accuracy,Test Accuracy,Train Time (s),Inference Time (s),Parameters
+Basic Residual,0.9911,0.9902,40.68,0.00477,24522
+Bottleneck Residual,0.9884,0.987,33.39,0.00477,18282
+Wide Residual,0.99,0.9924,41.04,0.00477,297930
